@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Official Privacy Policy for FolioScan — Private, offline-first Android document scanner, PDF converter, and secure vault." />
+  <title>Privacy Policy — FolioScan</title>
+  <style>
+    :root {
+      --bg: #f6f8fc;
+      --surface: #ffffff;
+      --surface-muted: #f0f4fb;
+      --border: #dfe6f2;
+      --text: #111827;
+      --text-secondary: #475569;
+      --primary: #0a64f0;
+      --primary-dark: #074ec0;
+      --primary-soft: #e8f0fe;
+      --success-bg: #ecfdf5;
+      --success-text: #065f46;
+      --shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c111a;
+        --surface: #141b26;
+        --surface-muted: #1b2433;
+        --border: #263246;
+        --text: #f1f5f9;
+        --text-secondary: #9fb0c7;
+        --primary: #3b82f6;
+        --primary-dark: #60a5fa;
+        --primary-soft: rgba(59, 130, 246, 0.14);
+        --success-bg: rgba(16, 185, 129, 0.14);
+        --success-text: #6ee7b7;
+        --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(12px);
+      background: color-mix(in srgb, var(--surface) 88%, transparent);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 1.1rem;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #2575fc 0%, #0a64f0 100%);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(10, 100, 240, 0.28);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 32px 20px 72px;
+    }
+
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      background: var(--surface-muted);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+    }
+
+    .pill-green {
+      background: var(--success-bg);
+      color: var(--success-text);
+      border-color: transparent;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.75rem, 3vw, 2.3rem);
+      line-height: 1.2;
+      letter-spacing: -0.025em;
+    }
+
+    .lead {
+      margin: 0;
+      color: var(--text-secondary);
+      font-size: 1.02rem;
+    }
+
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+      margin: 24px 0 0;
+    }
+
+    .highlight-card {
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+    }
+
+    .highlight-title {
+      font-weight: 700;
+      font-size: 0.92rem;
+      margin-bottom: 4px;
+    }
+
+    .highlight-desc {
+      margin: 0;
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+    }
+
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px 22px;
+      margin-bottom: 24px;
+    }
+
+    .toc-title {
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-secondary);
+      margin: 0 0 10px;
+    }
+
+    .toc-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .toc-links a {
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--primary);
+      background: var(--primary-soft);
+      padding: 6px 12px;
+      border-radius: 10px;
+    }
+
+    .toc-links a:hover {
+      text-decoration: underline;
+    }
+
+    .policy-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 28px 32px;
+      box-shadow: var(--shadow);
+    }
+
+    section + section {
+      margin-top: 32px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border);
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.25rem;
+      letter-spacing: -0.015em;
+      color: var(--text);
+    }
+
+    h3 {
+      margin: 18px 0 8px;
+      font-size: 1rem;
+      color: var(--text);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text-secondary);
+    }
+
+    ul {
+      margin: 8px 0 14px;
+      padding-left: 20px;
+      color: var(--text-secondary);
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    strong {
+      color: var(--text);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0 8px;
+      font-size: 0.9rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-secondary);
+      background: var(--surface-muted);
+    }
+
+    td {
+      color: var(--text-secondary);
+    }
+
+    .contact-box {
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      margin-top: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .contact-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 18px;
+      border-radius: 12px;
+      background: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+
+    .contact-btn:hover {
+      background: var(--primary-dark);
+    }
+
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+    }
+
+    @media (max-width: 640px) {
+      .hero, .policy-card {
+        padding: 22px 18px;
+      }
+      table, thead, tbody, th, td, tr {
+        display: block;
+      }
+      thead {
+        display: none;
+      }
+      tr {
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        margin-bottom: 10px;
+        padding: 8px;
+      }
+      td {
+        border-bottom: 0;
+        padding: 6px 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M4 7V5a1 1 0 0 1 1-1h2M17 4h2a1 1 0 0 1 1 1v2M20 17v2a1 1 0 0 1-1 1h-2M7 20H5a1 1 0 0 1-1-1v-2" stroke="#DCEBFF" stroke-width="2" stroke-linecap="round"/>
+            <rect x="7.5" y="6.5" width="9" height="11" rx="1.8" fill="#FFFFFF"/>
+            <path d="M10.2 10.2h3.8v1.3h-2.4v1h2v1.3h-2v2h-1.4v-5.6Z" fill="#0A64F0"/>
+          </svg>
+        </span>
+        <span>FolioScan</span>
+      </a>
+      <span class="badge">Google Play Privacy Policy</span>
+    </div>
+  </header>
+
+  <main class="container" id="top">
+    <div class="hero">
+      <div class="hero-meta">
+        <span class="pill pill-green">Offline-First &amp; Private</span>
+        <span class="pill">Effective Date: December 18, 2026</span>
+        <span class="pill">Package: com.aistudio.folioscan.krmpqx</span>
+      </div>
+      <h1>FolioScan Privacy Policy</h1>
+      <p class="lead">
+        FolioScan is built with privacy by design. Your scanned pages, PDFs, Word documents, signatures, and OCR text stay locally on your device — with no accounts, no ads, and no cloud tracking.
+      </p>
+
+      <div class="highlights">
+        <div class="highlight-card">
+          <div class="highlight-title">No Data Sold or Shared</div>
+          <p class="highlight-desc">FolioScan does not collect, sell, rent, or transmit your documents or personal data to external servers.</p>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-title">100% On-Device Processing</div>
+          <p class="highlight-desc">Scanning, edge detection, OCR text recognition, conversions, compression, and vault encryption run locally.</p>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-title">Minimal Permissions</div>
+          <p class="highlight-desc">Only Camera access is requested for scanning, and importing/exporting uses Android's system pickers.</p>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-title">You Control Deletion</div>
+          <p class="highlight-desc">Delete documents anytime inside the app, clear cache, or uninstall to remove all local app data.</p>
+        </div>
+      </div>
+    </div>
+
+    <nav class="toc" aria-label="Privacy Policy Sections">
+      <div class="toc-title">On This Page</div>
+      <div class="toc-links">
+        <a href="#overview">1. Overview</a>
+        <a href="#data-collection">2. Data Collection &amp; Storage</a>
+        <a href="#permissions">3. Permissions &amp; Device Access</a>
+        <a href="#processing">4. On-Device Processing &amp; Sharing</a>
+        <a href="#security">5. Security &amp; Retention</a>
+        <a href="#user-rights">6. Your Rights &amp; Choices</a>
+        <a href="#children">7. Children's Privacy</a>
+        <a href="#updates">8. Policy Updates</a>
+        <a href="#contact">9. Contact Information</a>
+      </div>
+    </nav>
+
+    <article class="policy-card">
+      <section id="overview">
+        <h2>1. Overview &amp; Scope</h2>
+        <p>
+          This Privacy Policy explains how <strong>FolioScan</strong> ("we", "our", or "the App"), an Android document scanning, PDF conversion, and document organization application (Android package <code>com.aistudio.folioscan.krmpqx</code>), handles information when you use the App.
+        </p>
+        <p>
+          FolioScan operates primarily offline on your device. We do not require user registration or accounts, we do not serve advertisements, and we do not operate remote servers to collect or store your documents.
+        </p>
+      </section>
+
+      <section id="data-collection">
+        <h2>2. Data Collection, Use &amp; Storage</h2>
+        <p>
+          In accordance with Google Play Data Safety requirements, FolioScan <strong>does not collect or transmit personal data off your device</strong> to developer servers. All content you create or import remains in your device's local storage.
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>What Is Handled</th>
+              <th>Where It Is Processed &amp; Stored</th>
+              <th>Collected Off-Device?</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Documents &amp; Scans</strong></td>
+              <td>Scanned document images, imported photos, PDFs, Word files (.docx / .dotx), and converted exports (PDF, JPG, PNG, DOCX, PPTX).</td>
+              <td>Stored locally in FolioScan's private app storage on your Android device (Room database and local files).</td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td><strong>OCR Extracted Text</strong></td>
+              <td>Text recognized from your document pages so you can search, copy, or convert to editable documents.</td>
+              <td>Processed locally via on-device ML Kit Text Recognition and stored locally on your device.</td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td><strong>Signatures &amp; Annotations</strong></td>
+              <td>Handwritten signatures, annotations, and document folder organization created by you.</td>
+              <td>Stored locally on your device only.</td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td><strong>App Preferences</strong></td>
+              <td>Display layout (grid/list), theme preferences, export quality preset, and biometric lock toggle.</td>
+              <td>Stored locally via Android Jetpack DataStore.</td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td><strong>Analytics, Ads &amp; Identifiers</strong></td>
+              <td>Advertising IDs, behavioral analytics, location data, or third-party tracking SDKs.</td>
+              <td>Not used or integrated in FolioScan.</td>
+              <td>No</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="permissions">
+        <h2>3. App Permissions &amp; Why We Request Them</h2>
+        <p>FolioScan follows least-privilege principles and requests only the permissions strictly required for user-initiated features:</p>
+        <ul>
+          <li>
+            <strong>Camera (<code>android.permission.CAMERA</code>):</strong> Used strictly when you tap Scan to capture document pages, receipts, notes, or IDs. Camera frames are processed locally on your device and are never uploaded or streamed elsewhere. Camera permission is optional—you can decline it and still import photos, PDFs, and Word files.
+          </li>
+          <li>
+            <strong>Zero-Permission File &amp; Photo Access:</strong> FolioScan uses Android's system Photo Picker and Storage Access Framework (SAF) when you choose to import files or save exports to a folder or gallery. This grants access only to the specific items you pick.
+          </li>
+          <li>
+            <strong>Biometric / Device Credential Lock (Optional):</strong> When enabled in Settings, FolioScan uses Android's system <code>BiometricPrompt</code> API (fingerprint, face unlock, or device PIN/pattern) to protect access to the App. FolioScan never reads, accesses, or stores your biometric templates.
+          </li>
+        </ul>
+      </section>
+
+      <section id="processing">
+        <h2>4. On-Device Processing, Backups &amp; Sharing</h2>
+        <h3>On-Device Libraries</h3>
+        <p>
+          Document edge detection and perspective correction (OpenCV), PDF rendering and generation, file compression, format conversions, and text recognition (Google ML Kit On-Device Text Recognition) run directly on your device hardware.
+        </p>
+        <h3>User-Initiated Sharing &amp; Exporting</h3>
+        <p>
+          FolioScan only sends a document outside the App when you explicitly choose <strong>Share</strong>, <strong>Export</strong>, or <strong>Save to Device/Gallery</strong>. Once you share or export a file to another application (such as an email client, messaging app, or cloud drive), that destination app's own privacy policy governs how it handles your file.
+        </p>
+        <h3>Android System Backups</h3>
+        <p>
+          FolioScan supports standard Android OS backup controls (<code>allowBackup</code>). If you have Android Auto Backup enabled in your device's system settings, your device manufacturer or Google account backup service may back up app data according to your device settings and Google's privacy terms. You can turn off Android device backup at any time in your Android System Settings.
+        </p>
+      </section>
+
+      <section id="security">
+        <h2>5. Data Security &amp; Retention</h2>
+        <ul>
+          <li><strong>Local Sandboxing:</strong> Documents and metadata are stored inside Android's sandboxed application storage, isolated from other apps unless you explicitly share or export a file.</li>
+          <li><strong>Local Protection Tools:</strong> FolioScan provides an optional Biometric App Lock and local PDF Vault encryption to help protect sensitive files on your device.</li>
+          <li><strong>Retention &amp; Deletion:</strong> Because we do not store your data on external servers, you decide how long data is kept. Deleting a document, page, or signature removes it from the App's local database and storage. Uninstalling FolioScan or clearing App Storage in Android Settings permanently removes all local data stored by the App.</li>
+        </ul>
+      </section>
+
+      <section id="user-rights">
+        <h2>6. Your Privacy Rights &amp; Choices</h2>
+        <p>
+          Depending on your region (including under the <strong>GDPR</strong>, <strong>UK GDPR</strong>, <strong>CCPA/CPRA</strong>, <strong>POPIA</strong>, and similar data protection laws), you have rights regarding your personal information. Because FolioScan stores data exclusively on your device and does not collect personal data on external servers, you can exercise these rights directly at any time:
+        </p>
+        <ul>
+          <li><strong>Right of Access &amp; Data Portability:</strong> View all stored documents, folders, OCR text, and signatures inside FolioScan, and export your documents as PDF, JPG, PNG, DOCX, or PPTX files whenever you choose.</li>
+          <li><strong>Right to Rectification:</strong> Rename, crop, edit, re-order, or update any document or folder directly within the App.</li>
+          <li><strong>Right to Erasure (Deletion):</strong> Permanently delete individual pages, documents, signatures, or temporary cache inside the App, or wipe all app data via Android System Settings &rarr; Apps &rarr; FolioScan &rarr; Storage &rarr; Clear Storage, or by uninstalling the App.</li>
+          <li><strong>Right to Withdraw Consent / Control Permissions:</strong> Revoke Camera permission at any time in Android Settings, or disable Biometric App Lock in FolioScan Settings.</li>
+          <li><strong>No Sale or Sharing of Personal Data:</strong> FolioScan does not sell or share personal information for targeted advertising.</li>
+        </ul>
+        <p>
+          If you have any questions or wish to submit a privacy request or inquiry, you may contact us directly using the contact details in Section 9.
+        </p>
+      </section>
+
+      <section id="children">
+        <h2>7. Children's Privacy</h2>
+        <p>
+          FolioScan is a general-audience document utility and is not directed to children under the age of 13 (or the minimum age of digital consent in your country). We do not knowingly collect personal information from children. If you believe a child has contacted us directly with personal details via email, please reach out so we can promptly delete that correspondence.
+        </p>
+      </section>
+
+      <section id="updates">
+        <h2>8. Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time to reflect new features, legal requirements, or Google Play policy updates. Any changes will be posted on this page with an updated <strong>Effective Date</strong> at the top. Continued use of FolioScan after an update constitutes acceptance of the revised policy.
+        </p>
+      </section>
+
+      <section id="contact">
+        <h2>9. Contact Information</h2>
+        <p>
+          If you have any questions, concerns, or privacy requests regarding FolioScan or this Privacy Policy, please contact the developer:
+        </p>
+        <div class="contact-box">
+          <div>
+            <strong>FolioScan Developer Support</strong><br />
+            <span>Email: <a href="mailto:ketsimabotha77@gmail.com">ketsimabotha77@gmail.com</a></span><br />
+            <span style="font-size: 0.85rem;">App: FolioScan (<code>com.aistudio.folioscan.krmpqx</code>)</span>
+          </div>
+          <a class="contact-btn" href="mailto:ketsimabotha77@gmail.com?subject=FolioScan%20Privacy%20Inquiry">Contact Developer</a>
+        </div>
+      </section>
+    </article>
+
+    <footer>
+      &copy; 2026 FolioScan. All rights reserved. Hosted for Google Play Console Privacy Policy compliance.
+    </footer>
+  </main>
+</body>
+</html>
